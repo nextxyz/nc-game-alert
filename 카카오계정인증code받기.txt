@@ -1,0 +1,6 @@
+카카오 인증 code 발급용 URL (브라우저로 접속 → 리다이렉트 URL의 code 값 사용)
+
+https://kauth.kakao.com/oauth/authorize?response_type=code&client_id=${REST_API_KEY}&redirect_uri=${REDIRECT_URI}
+
+- ${REST_API_KEY} : 카카오 개발자 콘솔의 앱 REST API 키
+- ${REDIRECT_URI} : 앱에 등록한 Redirect URI (예: https://localhost.com)

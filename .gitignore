@@ -1,0 +1,9 @@
+.env/
+.env.secret
+
+# 카카오 토큰 (access/refresh token 포함 — 절대 커밋 금지)
+my_skills/kakao_token.json
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
